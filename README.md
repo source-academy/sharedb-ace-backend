@@ -6,6 +6,8 @@ Based on the original version by [She Jiayu](https://github.com/jiayushe/sharedb
 
 ## Running locally
 
+Needs Node 24 (the version in `.node-version`; see the [Node.js version](https://github.com/source-academy/documentation/blob/main/app/developer/node-version.md) page).
+
 ```
 $ git clone https://github.com/source-academy/sharedb-ace-backend.git
 $ yarn install
