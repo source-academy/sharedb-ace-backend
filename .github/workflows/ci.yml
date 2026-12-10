@@ -2,10 +2,10 @@ name: Run CI
 on:
   push:
     branches:
-      - ng
+      - main
   pull_request:
     branches:
-      - ng
+      - main
 
 jobs:
   lint:
